@@ -200,5 +200,5 @@ python3 -m pip install -r requirements.txt
 ## AI Tools Used
 
 - **Tool:** GitHub Copilot
-- **Purpose:** Code generation, debugging, documentation, and Azure IoT/Stream Analytics assistance
-- **Extent:** AI assistance was used to help design the simulation function,readme documentation, and explain Azure configuration and troubleshooting. The implementation was reviewed and tested within this repository.
+- **Purpose:** Simulation function, readme documentation
+
