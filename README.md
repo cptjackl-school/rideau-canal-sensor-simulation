@@ -201,4 +201,4 @@ python3 -m pip install -r requirements.txt
 
 - **Tool:** GitHub Copilot
 - **Purpose:** Code generation, debugging, documentation, and Azure IoT/Stream Analytics assistance
-- **Extent:** AI assistance was used to help design the simulator structure, write the Python implementation and documentation, and explain Azure configuration and troubleshooting. The implementation was reviewed and tested within this repository.
+- **Extent:** AI assistance was used to help design the simulation function,readme documentation, and explain Azure configuration and troubleshooting. The implementation was reviewed and tested within this repository.
